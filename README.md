@@ -107,7 +107,7 @@ aws s3 cp data/index.json.gz s3://<DataBucketName>/timetable/index.json.gz
   "question": {
     "type": "textarea",
     "title": "経路の検索",
-    "desc": "例: 明日の朝9時までに〇〇駅から市役所に行きたい",
+    "desc": "例: 明日の朝 10時までに都農駅から都農神社に行きたい",
     "required": true,
     "max_length": 500
   },

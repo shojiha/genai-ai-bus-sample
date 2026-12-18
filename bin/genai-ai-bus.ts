@@ -29,3 +29,5 @@ new BusRouteStack(app, `GenaiAiBus-${p.envName}`, {
     region: 'ap-northeast-1',
   },
 });
+
+cdk.Tags.of(app).add('Project', 'genai');
