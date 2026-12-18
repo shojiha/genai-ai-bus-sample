@@ -6,5 +6,4 @@ data/
 *.zip
 *.json.gz
 .DS_Store
-parameter.local.ts
 docs/exapp-context.md
